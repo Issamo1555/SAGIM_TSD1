@@ -1,0 +1,11 @@
+{
+  "name": "ecole-sagim/projet-php-1",
+  "description": "Petit projet PHP structuré pour étudiants et travail collaboratif.",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {}
+}
